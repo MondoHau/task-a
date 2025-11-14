@@ -1,0 +1,14 @@
+C:\Users\houju\Task\task-a\bin\Debug\net8.0\task-a.exe
+C:\Users\houju\Task\task-a\bin\Debug\net8.0\task-a.deps.json
+C:\Users\houju\Task\task-a\bin\Debug\net8.0\task-a.runtimeconfig.json
+C:\Users\houju\Task\task-a\bin\Debug\net8.0\task-a.dll
+C:\Users\houju\Task\task-a\bin\Debug\net8.0\task-a.pdb
+C:\Users\houju\Task\task-a\obj\Debug\net8.0\task-a.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\houju\Task\task-a\obj\Debug\net8.0\task-a.AssemblyInfoInputs.cache
+C:\Users\houju\Task\task-a\obj\Debug\net8.0\task-a.AssemblyInfo.cs
+C:\Users\houju\Task\task-a\obj\Debug\net8.0\task-a.csproj.CoreCompileInputs.cache
+C:\Users\houju\Task\task-a\obj\Debug\net8.0\task-a.dll
+C:\Users\houju\Task\task-a\obj\Debug\net8.0\refint\task-a.dll
+C:\Users\houju\Task\task-a\obj\Debug\net8.0\task-a.pdb
+C:\Users\houju\Task\task-a\obj\Debug\net8.0\task-a.genruntimeconfig.cache
+C:\Users\houju\Task\task-a\obj\Debug\net8.0\ref\task-a.dll
